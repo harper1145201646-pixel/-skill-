@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/article-web-generator/static/index.html"
+    },
+    {
+      "source": "/style.css",
+      "destination": "/article-web-generator/static/style.css"
+    },
+    {
+      "source": "/script.js",
+      "destination": "/article-web-generator/static/script.js"
+    }
+  ]
+}
