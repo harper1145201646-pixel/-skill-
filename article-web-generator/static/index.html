@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Web 文章生成器</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="control-panel">
+      <div class="brand">
+        <span class="brand-mark"></span>
+        <div>
+          <h1>文章生成器</h1>
+          <p>主题到图文草稿</p>
+        </div>
+      </div>
+
+      <label class="field">
+        <span>文章主题</span>
+        <textarea id="topic" rows="5" placeholder="例如：2026，AI 产品经理求职指南"></textarea>
+      </label>
+
+      <button id="generateBtn" class="primary-button">
+        <span>生成文章并自动配图</span>
+      </button>
+
+      <div class="regen-actions">
+        <button id="regenArticleBtn" class="secondary-button" disabled>重新生成文章内容</button>
+        <button id="regenImagesBtn" class="secondary-button" disabled>重新生成图片</button>
+      </div>
+
+      <div id="bunnyLoader" class="bunny-loader" hidden aria-live="polite">
+        <div class="bunny-stage">
+          <div class="bunny-shadow"></div>
+          <div class="bunny" aria-hidden="true">
+            <span class="ear left"></span>
+            <span class="ear right"></span>
+            <span class="head">
+              <span class="eye left"></span>
+              <span class="eye right"></span>
+              <span class="nose"></span>
+            </span>
+            <span class="body"></span>
+            <span class="tail"></span>
+            <span class="foot left"></span>
+            <span class="foot right"></span>
+          </div>
+        </div>
+        <p>小兔子正在帮你搬文章和配图...</p>
+      </div>
+
+      <div id="status" class="status">等待输入主题</div>
+
+      <section class="meta-card">
+        <h2>生成结果</h2>
+        <dl>
+          <dt>Markdown</dt>
+          <dd id="draftPath">尚未生成</dd>
+          <dt>HTML 预览</dt>
+          <dd id="previewPath">尚未生成</dd>
+          <dt>图片</dt>
+          <dd id="imageCount">0 张</dd>
+        </dl>
+      </section>
+
+      <section class="meta-card history-card">
+        <div class="history-header">
+          <h2>历史文章</h2>
+          <button id="refreshHistoryBtn" class="tiny-button">刷新</button>
+        </div>
+        <div id="historyList" class="history-list">
+          <p class="history-empty">暂无历史记录</p>
+        </div>
+      </section>
+    </aside>
+
+    <main class="preview-panel">
+      <div class="panel-header">
+        <div>
+          <p>即时预览</p>
+          <h2 id="previewTitle">生成后将在这里看到最终草稿</h2>
+        </div>
+      </div>
+      <article id="preview" class="article-preview empty">
+        <p>输入主题后，系统会生成文章文案，调用文章配图 skill 生成 3 张配图，并自动插入到草稿中。</p>
+      </article>
+    </main>
+
+    <aside class="markdown-panel">
+      <div class="panel-header compact">
+        <div>
+          <p>Markdown</p>
+          <h2>可复制草稿</h2>
+        </div>
+        <button id="copyBtn" class="ghost-button" disabled>复制</button>
+      </div>
+      <pre id="markdownOutput">暂无内容</pre>
+    </aside>
+  </div>
+
+  <script src="/script.js"></script>
+</body>
+</html>

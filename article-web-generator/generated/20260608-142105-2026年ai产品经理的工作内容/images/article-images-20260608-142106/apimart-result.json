@@ -1,0 +1,25 @@
+{
+  "code": 200,
+  "data": {
+    "actual_time": 32,
+    "completed": 1780899699,
+    "cost": 0.09,
+    "created": 1780899667,
+    "estimated_time": 100,
+    "id": "task_01KTJY8Q458N3Z1JRK509BZGDT",
+    "progress": 100,
+    "result": {
+      "images": [
+        {
+          "expires_at": 1780986099,
+          "url": [
+            "https://upload.apib.ai/f/image/9998219100301898-ef5e8bd0-5e89-4993-82bb-c9dc1b4bdfec-image_01KTJY94CRGS2V2VQWJYHXD9S0_0.jpg",
+            "https://upload.apib.ai/f/image/9998219100301898-737a3f27-07ad-4b32-a5ac-1604769209fd-image_01KTJY94CRGS2V2VQWJYHXD9S0_1.jpg",
+            "https://upload.apib.ai/f/image/9998219100301996-ab64244f-4bb4-46fa-a6eb-3661f00261cb-image_01KTJY94CRGS2V2VQWJYHXD9S0_2.jpg"
+          ]
+        }
+      ]
+    },
+    "status": "completed"
+  }
+}
